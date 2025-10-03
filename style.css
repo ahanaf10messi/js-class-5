@@ -1,0 +1,44 @@
+.container {
+    margin: auto;
+    width: 1100px;
+}
+
+body{
+    margin: 0 !important;
+}
+
+#background{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+
+}
+
+#background .container {
+    align-items: center;
+    text-align: center;
+}
+
+#background .container .change_button {
+    border: none;
+    padding: 10px 15px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+#range {
+    height: 10vh;
+    padding-top: 50px;
+}
+
+
+#range .container {
+    text-align: center;
+}
+
+#range .container .contain {
+    align-items: center;
+}
